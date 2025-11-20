@@ -1,8 +1,5 @@
-# Welcome to your Lovable project
 
 ## Project info
-
-**URL**: https://lovable.dev/projects/49b09fff-d59e-4a7b-b110-2382bb51a51e
 
 ## How can I edit this code?
 
